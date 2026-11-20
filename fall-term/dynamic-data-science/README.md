@@ -43,4 +43,4 @@ volume, and subsequent price reversal.
 **Topics:** Market microstructure, closing auctions, price pressure,
 overnight returns, liquidity
 
-Repository coming soon.
+[View repository →](https://github.com/jaimecrz3/closing-auction-price-pressure)
