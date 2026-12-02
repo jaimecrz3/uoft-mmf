@@ -69,4 +69,19 @@ Topics covered:
 
 ---
 
-Additional assignments will be added throughout the course.
+### Assignment 3 — Discrete-Time Options to Black–Scholes and the Greeks
+
+The third assignment connects discrete-time option pricing with continuous-time financial models, introducing Brownian motion, stochastic calculus, and the Black–Scholes framework.
+
+Topics covered:
+
+- Binomial option pricing: Cox–Ross–Rubinstein trees, risk-neutral probabilities, and the binomial formula for European call options
+- Brownian motion: Normal increments, covariance, correlation, and the Brownian scaling property
+- Properties of stochastic paths: The reflection principle, Brownian zero crossings, and the distinction between quadratic and total variation
+- Geometric Brownian motion: Lognormal stock prices, real-world versus risk-neutral probabilities, and the effect of drift on loss probabilities
+- Itô's lemma: Stochastic differentiation, the Itô correction, and expected values of powers of stock prices
+- Risk-neutral valuation: Pricing power contracts using discounted expected payoffs
+- Black–Scholes equation: Deriving a derivative's price function and verifying the no-arbitrage partial differential equation
+- Option Greeks: Delta, Gamma, Theta, and Vega, their financial interpretations, and their relationship through the Black–Scholes PDE
+
+[View Assignment 3](./assignments/03-discrete-time-options-to-black-scholes-and-greeks/CorzoGaldoJaime%20-%20Assignment3%20-%20PricingTheory.pdf)
